@@ -154,7 +154,7 @@ curl "https://funni.fun/kb/api/bulk?kb=guling&offset=0&limit=1000" > page1.json
 ## 本地使用
 
 ```bash
-git clone https://github.com/funni-fun165/funni-fun.git
+git clone https://github.com/funni-fun165/guling-kb.git
 cd <repo>
 
 # 全文检索（ripgrep）
@@ -216,7 +216,7 @@ for e in m['条目'][:10]:
 ---
 
 **整理者**：[funni.fun](https://funni.fun) · 倪海厦资料库 / 古零资料库项目
-仓库：<https://github.com/funni-fun165/funni-fun>
+仓库：<https://github.com/funni-fun165/guling-kb>
 
 ---
 
@@ -228,7 +228,7 @@ for e in m['条目'][:10]:
 | 单库说明书 | <https://funni.fun/kb/api/guling-guide.md> |
 | 全库清单（可下载） | <https://funni.fun/kb/api/bulk-manifest?kb=guling> |
 | 接入 AI / MCP | <https://funni.fun/kb/connect> |
-| 本仓库 | <https://github.com/funni-fun165/funni-fun> |
+| 本仓库 | <https://github.com/funni-fun165/guling-kb> |
 
 > **在微信公众号里搜「古零」「元吾氏」** 看到的是作者的原始发布；
 > 本仓库是把这些公开发布**整理成可全文检索的机器可读版本**，方便学习者检索、下载与 AI 引用。
